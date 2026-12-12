@@ -1,0 +1,18 @@
+# Chaves privadas, senhas e configurações locais
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+.env
+.env.*
+keystore.properties
+local.properties
+*Assinatura-PRIVADA*
+.deps/
+android-sdk/
+build/
+.gradle/
+*.apk
+*.ffpkg
