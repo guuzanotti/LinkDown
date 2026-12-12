@@ -35,5 +35,5 @@ Ao relatar um problema, informe o aparelho, firmware ou versão do Android, arma
 
 ## Créditos e licenças
 
-Desenvolvimento e integração: **guuzanotti**. Os componentes de terceiros mantêm suas respectivas licenças e créditos. A documentação das dependências e os avisos legais serão incluídos na publicação dos fontes.
+Desenvolvimento e integração do LinkDown: **guuzanotti**. O projeto PS5 deriva de PS Play, com origem em [ProsperoPlayer](https://github.com/KINGDKAK/ProsperoPlayer), e utiliza componentes de terceiros, incluindo partes do [PS5 Web File Manager](https://github.com/owendswang/ps5-web-file-manager). A versão PS5 mantém a licença GPL-3.0-or-later. Os avisos completos e a licença devem acompanhar os arquivos distribuídos. O código Android disponível é uma recuperação do APK final (Smali, DEX e patches), não o projeto Java original completo.
 
