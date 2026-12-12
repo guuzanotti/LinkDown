@@ -1,0 +1,3 @@
+// Links diretos são ativados quando a release pública contém os dois instaladores.
+const base = 'https://github.com/guuzanotti/LinkDown';
+fetch('https://api.github.com/repos/guuzanotti/LinkDown/releases/latest').then(r=>{if(!r.ok)throw Error('Release indisponível');return r.json()}).then(release=>{document.querySelectorAll('[data-asset]').forEach(a=>{const asset=release.assets.find(x=>x.name===a.dataset.asset);if(asset)a.href=asset.browser_download_url;});document.querySelector('#release-note').textContent='Confira os instaladores oficiais e os hashes de integridade na release.';}).catch(()=>{document.querySelector('#release-note').textContent='Os instaladores serão disponibilizados no GitHub Releases.';});
