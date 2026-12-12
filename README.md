@@ -29,7 +29,7 @@ A compatibilidade com hospedagens, firmwares e dispositivos pode variar. Use o a
 
 ## Bugs, sugestões e suporte
 
-Encontrou algum erro ou tem uma ideia de melhoria? Envie um relato em [Issues](https://github.com/guuzanotti/LinkDown/issues/new/choose). O canal de contato por e-mail será informado após a definição do endereço de suporte.
+Encontrou algum erro ou tem uma ideia de melhoria? Envie um relato em [Issues](https://github.com/guuzanotti/LinkDown/issues/new/choose). Você também pode enviar relatos de bugs, dúvidas e sugestões diretamente para [26zanotti@gmail.com](mailto:26zanotti@gmail.com).
 
 Ao relatar um problema, informe o aparelho, firmware ou versão do Android, armazenamento utilizado, passos para reproduzir e mensagem de erro. Capturas de tela são úteis, mas não compartilhe senhas, tokens, chaves privadas ou links de download privados.
 
