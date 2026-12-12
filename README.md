@@ -27,6 +27,10 @@ O PS5 precisa de um ambiente homebrew compatível. No Android, instale o APK ofi
 
 A compatibilidade com hospedagens, firmwares e dispositivos pode variar. Use o aplicativo apenas para conteúdos que você tenha autorização para baixar e instalar.
 
+## Código-fonte
+
+Os arquivos da versão v1.0 e as instruções para reconstruir o ZIP do PS5 estão em [Código-fonte e verificação SHA-256](CODIGO-FONTE.md).
+
 ## Bugs, sugestões e suporte
 
 Encontrou algum erro ou tem uma ideia de melhoria? Envie um relato em [Issues](https://github.com/guuzanotti/LinkDown/issues/new/choose). Você também pode enviar relatos de bugs, dúvidas e sugestões diretamente para [26zanotti@gmail.com](mailto:26zanotti@gmail.com).
