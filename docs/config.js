@@ -14,6 +14,6 @@ fetch('https://api.github.com/repos/guuzanotti/LinkDown/releases/latest')
   })
   .catch(() => {
     const hashLink = document.querySelector('#hash-link');
-    if (hashLink) hashLink.href = base + '/releases/latest';
+    // Preserva o link direto já definido no HTML se a API estiver indisponível.
     document.querySelector('#release-note').textContent = 'Consulte os instaladores e hashes no GitHub Releases.';
   });
