@@ -27,7 +27,7 @@ Desenvolvido por **guuzanotti**.
 
 ## Downloads e instalação
 
-Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira o arquivo SHA256SUMS.txt da publicação correspondente antes da instalação. Enquanto os novos instaladores não estiverem disponíveis, os links abaixo continuam apontando para a publicação atual.
+Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira o [arquivo SHA-256](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-SHA256.txt) antes da instalação.
 
 | Plataforma | Arquivo |
 | --- | --- |
