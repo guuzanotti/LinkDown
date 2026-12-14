@@ -1,38 +1,28 @@
-# Código-fonte — LinkDown v1.0
+# Código-fonte — LinkDown
 
 ## Downloads
 
-- [LinkDown-Fonte-Android.zip](https://github.com/guuzanotti/LinkDown/releases/download/v1.0/LinkDown-Fonte-Android.zip)
-- [LinkDown-PS5-Fonte.zip.part01](https://github.com/guuzanotti/LinkDown/releases/download/v1.0/LinkDown-PS5-Fonte.zip.part01)
-- [LinkDown-PS5-Fonte.zip.part02](https://github.com/guuzanotti/LinkDown/releases/download/v1.0/LinkDown-PS5-Fonte.zip.part02)
-- [LinkDown-PS5-Fonte.zip.part03](https://github.com/guuzanotti/LinkDown/releases/download/v1.0/LinkDown-PS5-Fonte.zip.part03)
+Os códigos-fonte são disponibilizados junto aos instaladores nas [Releases oficiais](https://github.com/guuzanotti/LinkDown/releases).
 
-O código PS5 foi dividido em três partes binárias para facilitar o envio. Baixe todas para a mesma pasta. O Android é distribuído como código recuperado (Smali, DEX e patches), não como projeto Java original completo.
+Arquivos preparados para a nova atualização:
 
-## Reconstruir o ZIP do PS5
+- `LinkDown-Fonte-Android.zip` — código Android recuperado, com Smali, DEX, patches e componentes de recompilação; não é o projeto Java original completo.
+- `LinkDown-Fonte-PS5.tar.gz` — código-fonte PS5 em arquivo compactado único.
+- `SHA256SUMS.txt` — hashes dos instaladores e dos códigos-fonte.
 
-Linux/macOS (terminal):
+Após a publicação da atualização, baixe os arquivos da Release mais recente. Não é necessário juntar partes do novo código-fonte PS5. As publicações anteriores podem ter arquivos divididos; consulte suas instruções específicas.
+
+## Extração e integridade
+
+Extraia o ZIP Android e o TAR.GZ PS5 com um descompactador compatível. Em Linux/macOS, o TAR.GZ também pode ser extraído com:
 
 ```sh
-cat LinkDown-PS5-Fonte.zip.part01 LinkDown-PS5-Fonte.zip.part02 LinkDown-PS5-Fonte.zip.part03 > LinkDown-PS5-Fonte.zip
+tar -xzf LinkDown-Fonte-PS5.tar.gz
 ```
 
-Windows (Prompt de Comando, não PowerShell):
+Confira os hashes da publicação correspondente: no Linux, `sha256sum -c SHA256SUMS.txt`; no macOS, `shasum -a 256 nome-do-arquivo`; no Windows, `certutil -hashfile nome-do-arquivo SHA256`.
 
-```bat
-copy /b LinkDown-PS5-Fonte.zip.part01+LinkDown-PS5-Fonte.zip.part02+LinkDown-PS5-Fonte.zip.part03 LinkDown-PS5-Fonte.zip
-```
+- [Hashes dos arquivos preparados para a nova atualização](docs/SHA256SUMS-atualizacao.txt)
+- [Hashes dos instaladores da publicação anterior](docs/SHA256SUMS.txt)
 
-Depois verifique o SHA-256 do ZIP reconstruído e extraia-o normalmente. No Linux, use `sha256sum LinkDown-PS5-Fonte.zip`; no macOS, `shasum -a 256 LinkDown-PS5-Fonte.zip`; no Windows, `certutil -hashfile LinkDown-PS5-Fonte.zip SHA256`.
-
-## SHA-256
-
-```text
-df5e88806db7bd5e530f2bed9ea9af870b2e999afdacc2d9d76e24c5baf10f9c  LinkDown-Fonte-Android.zip
-76a7c268688c9501813a310d50a6ef4c4894f618fb9e19f4ae91d59097c17c6f  LinkDown-PS5-Fonte.zip.part01
-c67513ad36da819e3c038172846895569b3ad9342f98711eb7bbe1cbcb8b7bd9  LinkDown-PS5-Fonte.zip.part02
-f29648d0f1dbf1cf71d44e302741170d910f17313a5edf82131c2b0c1394582e  LinkDown-PS5-Fonte.zip.part03
-36e4c3d957c86e1f20eb98c7f1a13385c0cfe7dd23ae5f58a3a3af787d0ca1eb  LinkDown-PS5-Fonte.zip
-```
-
-Consulte [LICENSE](LICENSE) e [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). A assinatura privada do Android não é distribuída.
+Consulte [LICENSE](LICENSE) e [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). A chave privada de assinatura do Android não é distribuída.

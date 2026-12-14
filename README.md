@@ -13,9 +13,21 @@ Desenvolvido por **guuzanotti**.
 - Acompanhamento do progresso e controle pelo aplicativo Android, pela rede local.
 - Limpeza de subpastas vazias identificadas como resíduos da extração, preservando jogos em formato de pasta.
 
+## Nova atualização
+
+- Motor Nitro otimizado para downloads, com seleção manual ou IA Ultra de conexões.
+- Modos de velocidade Sem limite e Ultra, com ajuste adaptativo no Ultra.
+- Extração de ZIP, RAR e 7Z e progresso numérico de download, extração e instalação.
+- Instalação e exclusão automática de PKG, conforme as opções selecionadas.
+- Limpeza de compactados e pastas residuais após a conclusão das operações, preservando PKGs pendentes e jogos em formato de pasta.
+- Ajustes para SSD interno, NVMe, HD e USB externos.
+- Melhorias no controle remoto Android e no tratamento de links GoFile compatíveis.
+
+**Configurações padrão:** Nitro, IA Ultra, DNS Cloudflare e Sem limite. Todas podem ser alteradas.
+
 ## Downloads e instalação
 
-Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira os [hashes SHA-256](docs/SHA256SUMS.txt) antes da instalação.
+Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira o arquivo SHA256SUMS.txt da publicação correspondente antes da instalação. Enquanto os novos instaladores não estiverem disponíveis, os links abaixo continuam apontando para a publicação atual.
 
 | Plataforma | Arquivo |
 | --- | --- |
@@ -29,7 +41,7 @@ A compatibilidade com hospedagens, firmwares e dispositivos pode variar. Use o a
 
 ## Código-fonte
 
-Os arquivos da versão v1.0 e as instruções para reconstruir o ZIP do PS5 estão em [Código-fonte e verificação SHA-256](CODIGO-FONTE.md).
+Consulte [Código-fonte e verificação SHA-256](CODIGO-FONTE.md) para baixar os arquivos correspondentes à publicação escolhida.
 
 ## Bugs, sugestões e suporte
 

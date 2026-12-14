@@ -1,11 +1,29 @@
-# LinkDown — by guuzanotti
+# LinkDown
 
-Gerenciador de downloads para PS5 e controle remoto Android. Suporte a links diretos, hospedagens compatíveis, Torrent e Magnet, extração ZIP/RAR/7Z, PKG, SSD, HD, USB e NVMe. Inclui Excluir SubPastas, restrito a diretórios vazios registrados como resíduos de extração.
+Desenvolvido por **guuzanotti** — gerenciador de downloads para PS5 com controle remoto pelo Android.
+
+## Nova atualização
+
+- Motor Nitro otimizado para downloads, com seleção manual ou IA Ultra de conexões.
+- Modos de velocidade Sem limite e Ultra, com ajuste adaptativo no Ultra.
+- Extração de ZIP, RAR e 7Z e progresso numérico de download, extração e instalação.
+- Instalação e exclusão automática de PKG, conforme as opções selecionadas.
+- Limpeza de compactados e pastas residuais após a conclusão das operações, preservando PKGs pendentes e jogos em formato de pasta.
+- Ajustes para SSD interno, NVMe, HD e USB externos.
+- Melhorias no controle remoto Android e no tratamento de links GoFile compatíveis.
+
+**Configurações padrão:** Nitro, IA Ultra, DNS Cloudflare e Sem limite. Todas podem ser alteradas.
+
+## Arquivos
 
 - PS5: `LinkDown.ffpkg`
 - Android: `LinkDown.apk`
-- iOS: desenvolvimento planejado para breve, sem data definida.
+- Código-fonte Android: `LinkDown-Fonte-Android.zip`
+- Código-fonte PS5: `LinkDown-Fonte-PS5.tar.gz`
+- Integridade: `SHA256SUMS.txt`
 
-Bugs e sugestões: 26zanotti@gmail.com ou Issues.
+iOS: desenvolvimento planejado, sem data definida.
 
-Requer ambiente homebrew compatível. Confira SHA-256 e utilize conteúdos autorizados. A compatibilidade depende do aparelho, firmware e hospedagem.
+Requer ambiente homebrew compatível. Use somente conteúdos autorizados. O desempenho e a compatibilidade dependem do dispositivo, armazenamento, firmware, rede e servidor. Confira os hashes SHA-256 antes da instalação.
+
+Bugs e sugestões: [Issues](https://github.com/guuzanotti/LinkDown/issues) ou 26zanotti@gmail.com.
