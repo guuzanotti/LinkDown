@@ -4,6 +4,10 @@ Desenvolvido por **guuzanotti** — gerenciador de downloads para PS5 com contro
 
 ## Nova atualização
 
+- Identidade visual renovada, com tons de verde e azul-água.
+- Interface Android mais compacta e melhorias no gerenciamento de arquivos e na troca de armazenamento.
+
+
 - Motor Nitro otimizado para downloads, com seleção manual ou IA Ultra de conexões.
 - Modos de velocidade Sem limite e Ultra, com ajuste adaptativo no Ultra.
 - Extração de ZIP, RAR e 7Z e progresso numérico de download, extração e instalação.
@@ -18,8 +22,8 @@ Desenvolvido por **guuzanotti** — gerenciador de downloads para PS5 com contro
 
 - PS5: `LinkDown.ffpkg`
 - Android: `LinkDown.apk`
-- Código-fonte Android: `LinkDown-Fonte-Android.zip`
-- Código-fonte PS5: `LinkDown-Fonte-PS5.tar.gz`
+- Código-fonte Android: `LinkDown-Android-Fonte.zip`
+- Código-fonte PS5: `LinkDown-PS5-Fonte.tar.gz`
 - Integridade: `LinkDown-SHA256.txt`
 
 iOS: desenvolvimento planejado, sem data definida.
