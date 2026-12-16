@@ -1,9 +1,64 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="LinkDown — gerenciador de downloads para PS5 com controle remoto Android."><title>LinkDown — by guuzanotti</title><meta name="theme-color" content="#091f3e"><link rel="icon" type="image/png" href="assets/logo.png"><link rel="stylesheet" href="style.css"></head>
-<body><main><header><img src="assets/logo.png" alt="Logotipo do LinkDown" width="128" height="128" onerror="this.hidden=true"><div><span class="eyebrow">PS5 · ANDROID</span><h1>LinkDown</h1><p>by guuzanotti</p></div></header>
-<section class="hero"><h2>Seus downloads, em um só lugar.</h2><p>Gerencie transferências, extrações e arquivos do PS5. Acompanhe o console pelo Android, na mesma rede local.</p><div class="buttons"><a data-asset="LinkDown.ffpkg" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown.ffpkg">Baixar para PS5 <small>FFPKG</small></a><a data-asset="LinkDown.apk" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown.apk">Baixar para Android <small>APK</small></a></div><p id="release-note" class="muted">Consulte os instaladores disponíveis em GitHub Releases.</p></section>
-<section class="features"><article><h3>Downloads</h3><p>Motor Nitro, IA Ultra de conexões, modos Sem limite e Ultra, links diretos, Torrent e Magnet. Hospedagens podem exigir interação e autenticação.</p></article><article><h3>Armazenamento</h3><p>SSD PS5, NVMe, HD e USB. Capacidade e gerenciamento de arquivos.</p></article><article><h3>Extração e PKG</h3><p>ZIP, RAR, 7Z, instalação de PKG e limpeza automática de compactados e resíduos da extração, com proteção de jogos e PKGs pendentes.</p></article><article><h3>Controle pelo celular</h3><p>Pareie o Android com o LinkDown no PS5 e acompanhe as operações.</p></article></section>
-<section class="update"><h2>Nova atualização</h2><p>Desempenho Nitro, seleção inteligente de conexões com IA Ultra, progresso numérico e melhorias na limpeza de arquivos e no controle pelo Android.</p><p class="muted">Configurações padrão: Nitro · IA Ultra · Cloudflare · Sem limite.</p></section>
-<section id="instalacao"><h2>Instalação</h2><p><strong>PS5:</strong> utilize um ambiente homebrew compatível com FFPKG. Instale o pacote conforme as instruções do seu ambiente.</p><p><strong>Android:</strong> instale o APK, autorize a instalação da fonte se necessário e conecte o telefone à mesma rede do PS5. Abra LinkDown nos dois aparelhos e siga o pareamento.</p><p>A compatibilidade de firmware e hospedagens deve ser confirmada na prática. Faça backup dos arquivos importantes e use somente conteúdos autorizados.</p><p><a id="hash-link" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-SHA256.txt">SHA-256 da release</a> · <a href="SHA256SUMS-atualizacao.txt">Hashes com os nomes atuais</a> · <a id="source-link" href="https://github.com/guuzanotti/LinkDown/blob/main/CODIGO-FONTE.md">Código e documentação</a></p><p class="source-links"><a data-asset="LinkDown-PS5-Fonte.tar.gz" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-PS5-Fonte.tar.gz">Código-fonte PS5</a> · <a data-asset="LinkDown-Android-Fonte.zip" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-Android-Fonte.zip">Código-fonte Android</a></p></section>
-<section class="extra"><h2>iOS — em breve</h2><p>A versão para iPhone e iPad está planejada para desenvolvimento em breve. Ainda não há data de lançamento definida.</p><h2>Suporte e sugestões</h2><p>Encontrou um bug ou tem uma ideia de melhoria? Envie um e-mail para <a href="mailto:26zanotti@gmail.com">26zanotti@gmail.com</a> ou utilize as <a href="https://github.com/guuzanotti/LinkDown/issues">Issues do GitHub</a>.</p><p>Informe a plataforma, firmware ou versão Android, armazenamento, passos para reproduzir e mensagem de erro. Não compartilhe dados privados.</p></section>
-<footer>LinkDown · by guuzanotti · Projeto independente, sem afiliação oficial à Sony ou Google. Créditos e licenças no repositório.</footer></main><script src="config.js"></script></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LinkDown — gerenciador de downloads para PS5 com controle remoto Android.">
+<meta name="theme-color" content="#070e0e">
+<meta property="og:title" content="LinkDown — PS5 e Android">
+<meta property="og:description" content="Seus downloads, arquivos e instalações em um só lugar.">
+<meta property="og:image" content="https://guuzanotti.github.io/LinkDown/assets/logo-verde.webp">
+<title>LinkDown — by guuzanotti</title>
+<link rel="icon" type="image/webp" href="assets/logo-verde.webp">
+<link rel="stylesheet" href="style.css?v=20261216">
+</head>
+<body>
+<a class="skip" href="#principal">Ir para o conteúdo</a>
+<div class="ambient" aria-hidden="true"></div>
+<header class="top wrap">
+<a class="brand" href="./" aria-label="LinkDown, início"><img src="assets/logo-verde.webp" alt="" width="44" height="44"><span>Link<span class="gradient">Down</span><small>by guuzanotti</small></span></a>
+<nav aria-label="Navegação"><a href="#recursos">Recursos</a><a href="#instalacao">Instalação</a><a href="#suporte">Suporte</a><a class="nav-github" href="https://github.com/guuzanotti/LinkDown">GitHub ↗</a></nav>
+</header>
+<main id="principal" class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy"><span class="eyebrow"><i></i> PS5 &nbsp; / &nbsp; ANDROID</span>
+<h1 id="hero-title">Seus downloads.<br><span class="gradient">Seu controle.</span></h1>
+<p class="lead">Gerencie downloads, arquivos e instalações no PS5. Acompanhe tudo pelo Android, na mesma rede local.</p>
+<div class="download-grid">
+<a class="download primary" data-asset="LinkDown.ffpkg" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown.ffpkg"><span><strong>Baixar para PS5</strong><small>FFPKG · Console</small></span><span class="dl-symbol" aria-hidden="true">↓</span></a>
+<a class="download secondary" data-asset="LinkDown.apk" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown.apk"><span><strong>Baixar para Android</strong><small>APK · Celular</small></span><span class="dl-symbol" aria-hidden="true">↓</span></a>
+</div>
+<p id="release-note" class="fine">Instaladores oficiais disponíveis no GitHub.</p>
+</div>
+<div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><img src="assets/logo-verde.webp" alt="Logotipo LinkDown: corrente metálica verde e azul-água com seta de download" width="160" height="160"><span class="art-caption">LINKDOWN <span>·</span> BY GUUZANOTTI</span></div>
+</section>
+<section class="strip" aria-label="Tecnologias"><span>NITRO</span><span>IA ULTRA</span><span>TORRENT &amp; MAGNET</span><span>ZIP / RAR / 7Z</span></section>
+<section id="recursos" class="section">
+<div class="section-head"><span class="eyebrow">01 / RECURSOS</span><h2>Feito para simplificar.</h2><p>Do download à organização dos seus arquivos.</p></div>
+<div class="features">
+<article><span class="feature-mark" aria-hidden="true">↓</span><h3>Downloads</h3><p>Motor Nitro, IA Ultra, modos Sem limite e Ultra. Links diretos, hospedagens compatíveis, Torrent e Magnet.</p></article>
+<article><span class="feature-mark" aria-hidden="true">▤</span><h3>Armazenamento</h3><p>Gerencie seus arquivos no SSD interno, NVMe, HD e dispositivos USB compatíveis.</p></article>
+<article><span class="feature-mark" aria-hidden="true">◇</span><h3>Extração e PKG</h3><p>Extração ZIP, RAR e 7Z, instalação de PKG e opções de limpeza automática.</p></article>
+<article><span class="feature-mark" aria-hidden="true">▯</span><h3>Controle remoto</h3><p>Pareie o Android com o PS5 e acompanhe a fila e o progresso na rede local.</p></article>
+</div>
+<div class="update"><div><span class="eyebrow">NOVA ATUALIZAÇÃO</span><h3>Uma nova identidade.</h3><p>Visual renovado em verde e azul-água, interface Android mais compacta e melhorias no gerenciamento de arquivos e na troca de armazenamento.</p></div><a class="text-link" href="https://github.com/guuzanotti/LinkDown/releases/latest">Ver publicação ↗</a></div>
+</section>
+<section id="instalacao" class="section">
+<div class="section-head"><span class="eyebrow">02 / PRIMEIROS PASSOS</span><h2>Instale e conecte.</h2></div>
+<div class="steps">
+<article><span class="step-num">01</span><h3>PS5</h3><p>Use um ambiente homebrew compatível com FFPKG e instale o pacote do LinkDown conforme as instruções do seu ambiente.</p></article>
+<article><span class="step-num">02</span><h3>Android</h3><p>Instale o APK oficial, autorize a instalação da fonte se necessário e mantenha o celular na mesma rede do console.</p></article>
+<article><span class="step-num">03</span><h3>Pareamento</h3><p>Abra o LinkDown nos dois aparelhos e siga as instruções de conexão exibidas.</p></article>
+</div>
+<p class="fine">A compatibilidade depende do firmware, dispositivo e hospedagem. Use apenas conteúdos autorizados e faça backup dos arquivos importantes.</p>
+<div class="source-panel"><div><h3>Código-fonte e integridade</h3><p>Arquivos oficiais, documentação e verificação SHA-256.</p></div><div class="source-links"><a data-asset="LinkDown-PS5-Fonte.tar.gz" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-PS5-Fonte.tar.gz">Fonte PS5 ↗</a><a data-asset="LinkDown-Android-Fonte.zip" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-Android-Fonte.zip">Fonte Android ↗</a><a id="hash-link" href="https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-SHA256.txt">SHA-256 ↗</a><a href="SHA256SUMS-atualizacao.txt">Hashes com os nomes atuais ↗</a><a href="https://github.com/guuzanotti/LinkDown/blob/main/CODIGO-FONTE.md">Documentação ↗</a></div></div>
+</section>
+<section id="suporte" class="section support">
+<div><span class="eyebrow">03 / COMUNIDADE</span><h2>Ajude a evoluir o LinkDown.</h2><p>Envie dúvidas, sugestões e relatos de bugs com a plataforma, o firmware, os passos para reproduzir e a mensagem de erro. Não compartilhe dados privados.</p><div class="support-links"><a href="https://github.com/guuzanotti/LinkDown/issues">GitHub Issues ↗</a><a href="mailto:26zanotti@gmail.com">Enviar e-mail ↗</a></div></div>
+<aside><span class="eyebrow">EM DESENVOLVIMENTO PLANEJADO</span><h3>iOS</h3><p>Versão para iPhone e iPad planejada, sem data de lançamento definida.</p></aside>
+</section>
+</main>
+<footer class="wrap"><div class="footer-brand"><img src="assets/logo-verde.webp" alt="" width="36" height="36"><div>Link<span class="gradient">Down</span><small>by guuzanotti</small></div></div><p>Projeto independente, sem afiliação oficial à Sony ou Google.<br><a href="https://github.com/guuzanotti/LinkDown/blob/main/LICENSE">Licença</a> · <a href="https://github.com/guuzanotti/LinkDown/blob/main/THIRD_PARTY_NOTICES.md">Créditos</a> · <a href="https://github.com/guuzanotti/LinkDown">GitHub</a></p></footer>
+<script src="config.js?v=20261216" defer></script>
+</body>
+</html>
