@@ -21,10 +21,11 @@ Desenvolvido por **guuzanotti** — gerenciador de downloads para PS5 com contro
 ## Arquivos
 
 - PS5: `LinkDown.ffpkg`
-- Android: `LinkDown.apk`
+- Android: `LinkDown-Android.apk`
 - Código-fonte Android: `LinkDown-Android-Fonte.zip`
 - Código-fonte PS5: `LinkDown-PS5-Fonte.tar.gz`
-- Integridade: `LinkDown-SHA256.txt`
+- Integridade Android: `LinkDown-Android-SHA256.txt`
+- Integridade PS5 e Android: [lista completa de hashes](docs/SHA256SUMS-atualizacao.txt)
 
 iOS: desenvolvimento planejado, sem data definida.
 

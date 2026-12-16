@@ -1,6 +1,6 @@
 // A página acompanha automaticamente os arquivos da release pública mais recente.
 const repository = 'https://github.com/guuzanotti/LinkDown';
-const aliases = {'LinkDown-PS5-Fonte.tar.gz':['LinkDown-PS5-Fonte.tar.gz','LinkDown-Fonte-PS5.tar.gz'],'LinkDown-Android-Fonte.zip':['LinkDown-Android-Fonte.zip','LinkDown-Fonte-Android.zip']};
+const aliases = {'LinkDown-Android.apk':['LinkDown-Android.apk','LinkDown.apk'],'LinkDown-PS5-Fonte.tar.gz':['LinkDown-PS5-Fonte.tar.gz','LinkDown-Fonte-PS5.tar.gz'],'LinkDown-Android-Fonte.zip':['LinkDown-Android-Fonte.zip','LinkDown-Fonte-Android.zip']};
 fetch('https://api.github.com/repos/guuzanotti/LinkDown/releases/latest')
   .then(response => { if (!response.ok) throw new Error('Release indisponível'); return response.json(); })
   .then(release => {
@@ -10,7 +10,7 @@ fetch('https://api.github.com/repos/guuzanotti/LinkDown/releases/latest')
       const asset = assets.find(item => names.includes(item.name));
       link.href = asset ? asset.browser_download_url : repository + '/releases/latest';
     });
-    const hash = assets.find(item => ['LinkDown-SHA256.txt','SHA256SUMS.txt'].includes(item.name));
+    const hash = assets.find(item => ['LinkDown-Android-SHA256.txt','LinkDown-SHA256.txt','SHA256SUMS.txt'].includes(item.name));
     const hashLink = document.querySelector('#hash-link');
     if (hashLink) hashLink.href = hash ? hash.browser_download_url : repository + '/releases/latest';
     const note = document.querySelector('#release-note');

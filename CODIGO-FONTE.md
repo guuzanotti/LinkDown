@@ -8,7 +8,7 @@ Arquivos da atualização publicada:
 
 - [LinkDown-Android-Fonte.zip](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-Android-Fonte.zip) — código Android recuperado, com Smali, DEX, patches e componentes de recompilação; não é o projeto Java original completo.
 - [LinkDown-PS5-Fonte.tar.gz](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-PS5-Fonte.tar.gz) — código-fonte PS5 em arquivo compactado único.
-- [LinkDown-SHA256.txt](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-SHA256.txt) — hashes dos instaladores e dos códigos-fonte.
+- [LinkDown-Android-SHA256.txt](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-Android-SHA256.txt) — hashes do instalador e código-fonte Android. Para verificar também o PS5, consulte a lista completa abaixo.
 
 Baixe os arquivos da Release mais recente. Não é necessário juntar partes do novo código-fonte PS5. As publicações anteriores podem ter arquivos divididos; consulte suas instruções específicas.
 

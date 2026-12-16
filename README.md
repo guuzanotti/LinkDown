@@ -31,12 +31,12 @@ Desenvolvido por **guuzanotti**.
 
 ## Downloads e instalação
 
-Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira o [arquivo SHA-256](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-SHA256.txt) ou a [lista com os nomes atuais dos arquivos](docs/SHA256SUMS-atualizacao.txt) antes da instalação.
+Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira o [arquivo SHA-256 Android](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-Android-SHA256.txt) ou a [lista SHA-256 completa (PS5 e Android)](docs/SHA256SUMS-atualizacao.txt) antes da instalação.
 
 | Plataforma | Arquivo |
 | --- | --- |
 | PS5 | [LinkDown.ffpkg](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown.ffpkg) |
-| Android | [LinkDown.apk](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown.apk) |
+| Android | [LinkDown-Android.apk](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-Android.apk) |
 | iOS | Planejado para desenvolvimento em breve; sem data de lançamento confirmada |
 
 O PS5 precisa de um ambiente homebrew compatível. No Android, instale o APK oficial e faça o pareamento com o LinkDown aberto no PS5, seguindo as instruções exibidas. Mantenha os aparelhos na mesma rede local.
