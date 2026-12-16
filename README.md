@@ -15,6 +15,10 @@ Desenvolvido por **guuzanotti**.
 
 ## Nova atualização
 
+- Identidade visual renovada, com tons de verde e azul-água.
+- Interface Android mais compacta e melhorias no gerenciamento de arquivos e na troca de armazenamento.
+
+
 - Motor Nitro otimizado para downloads, com seleção manual ou IA Ultra de conexões.
 - Modos de velocidade Sem limite e Ultra, com ajuste adaptativo no Ultra.
 - Extração de ZIP, RAR e 7Z e progresso numérico de download, extração e instalação.
@@ -27,7 +31,7 @@ Desenvolvido por **guuzanotti**.
 
 ## Downloads e instalação
 
-Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira o [arquivo SHA-256](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-SHA256.txt) antes da instalação.
+Os instaladores oficiais estão disponíveis em [GitHub Releases](https://github.com/guuzanotti/LinkDown/releases/latest). Confira o [arquivo SHA-256](https://github.com/guuzanotti/LinkDown/releases/latest/download/LinkDown-SHA256.txt) ou a [lista com os nomes atuais dos arquivos](docs/SHA256SUMS-atualizacao.txt) antes da instalação.
 
 | Plataforma | Arquivo |
 | --- | --- |
